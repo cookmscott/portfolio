@@ -11,6 +11,8 @@ A small collection of projects, apps, and photography work I’ve built over the
 
 **What it does:** Lets photographers create a shareable gallery for authenticated images and preserve trust signals around their work.
 
+**Code:** [cookmscott/proof-in-bio](https://github.com/cookmscott/proof-in-bio)
+
 <p align="center">
   <img src="./images/resized/proofinbio1.png" alt="Proof in Bio screenshot 1" width="32%" />
   <img src="./images/resized/proofinbio2.png" alt="Proof in Bio screenshot 2" width="32%" />
@@ -25,6 +27,8 @@ A small collection of projects, apps, and photography work I’ve built over the
 **Built with:** Vue.js, Google Cloud backend, heavy client-side photo processing
 
 **What it does:** Lets users design and apply watermarks to one or more images, with batch export, resize, and rename workflows. The product emphasizes fast browser-based processing, auto scaling, and support for high-resolution images.
+
+**Code:** [cookmscott/watermarks-app](https://github.com/cookmscott/watermarks-app) (web app) · [cookmscott/watermarks-landing](https://github.com/cookmscott/watermarks-landing) (landing page)
 
 **Demo:** Featured in a friendly YouTube walkthrough by Joseph Todd: [Watch the demo](https://www.youtube.com/watch?v=Zu_nDVMKE54)
 
