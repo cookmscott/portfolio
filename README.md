@@ -4,7 +4,7 @@ A small collection of projects, apps, and photography work I’ve built over the
 
 ## Projects
 
-### [Proof in Bio](https://proof-in-bio.com)
+### [Proof in Bio](https://proof-in-bio.com) <sub>2025</sub>
 **What it is:** A proof gallery for photographers to publish and share verified photos when platforms strip metadata. The site positions itself as a permanent proof page photographers can send to editors, collectors, and clients.
 
 **Built with:** AWS, EC2, Svelte, Tailwind CSS
@@ -19,7 +19,7 @@ A small collection of projects, apps, and photography work I’ve built over the
 
 ---
 
-### [Watermarks.io](https://watermarks.io)
+### [Watermarks.io](https://watermarks.io) <sub>2019</sub>
 **What it is:** A browser-based watermarking tool for photographers and creators.
 
 **Built with:** Vue.js, Google Cloud backend, heavy client-side photo processing
@@ -36,7 +36,7 @@ A small collection of projects, apps, and photography work I’ve built over the
 
 ---
 
-### LokJot App
+### LokJot App <sub>2021</sub>
 **What it is:** A private and secure note-taking app.
 
 **Built with:** Flutter
@@ -57,7 +57,7 @@ A small collection of projects, apps, and photography work I’ve built over the
 
 ---
 
-### [Flutter Clock Challenge Winner](https://github.com/cookmscott/FlutterClockChallenge)
+### [Flutter Clock Challenge Winner](https://github.com/cookmscott/FlutterClockChallenge) <sub>2020</sub>
 **What it is:** My submission to the Flutter Clock Challenge.
 
 **Built with:** Flutter / Dart
